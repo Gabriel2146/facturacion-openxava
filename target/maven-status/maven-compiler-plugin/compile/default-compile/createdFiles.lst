@@ -1,0 +1,12 @@
+com\yourcompany\facturacion\modelo\Direccion.class
+com\yourcompany\facturacion\modelo\Categoria.class
+com\yourcompany\facturacion\modelo\Autor.class
+com\yourcompany\facturacion\modelo\Factura.class
+com\yourcompany\facturacion\calculadores\CalculadorSiguienteNumeroParaAnyo.class
+com\yourcompany\facturacion\modelo\Identificable.class
+com\yourcompany\facturacion\modelo\Pedido.class
+com\yourcompany\facturacion\modelo\Producto.class
+com\yourcompany\facturacion\run\facturacion.class
+com\yourcompany\facturacion\modelo\DocumentoComercial.class
+com\yourcompany\facturacion\modelo\Cliente.class
+com\yourcompany\facturacion\modelo\Detalle.class

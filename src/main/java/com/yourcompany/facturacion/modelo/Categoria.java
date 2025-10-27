@@ -1,0 +1,12 @@
+package com.yourcompany.facturacion.modelo;
+
+import javax.persistence.*;
+
+import lombok.*;
+ 
+@Entity @Getter @Setter
+public class Categoria extends Identificable { // Extiende de Identificable
+
+    @Column(length=50)
+    String descripcion;
+}
